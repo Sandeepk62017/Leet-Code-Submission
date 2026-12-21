@@ -7,6 +7,7 @@ My Leet Code DSA Solutions in Java
 |  |
 | ------- |
 | [0034-find-first-and-last-position-of-element-in-sorted-array](https://github.com/Sandeepk62017/Leet-Code-Submission/tree/master/0034-find-first-and-last-position-of-element-in-sorted-array) |
+| [0074-search-a-2d-matrix](https://github.com/Sandeepk62017/Leet-Code-Submission/tree/master/0074-search-a-2d-matrix) |
 | [0189-rotate-array](https://github.com/Sandeepk62017/Leet-Code-Submission/tree/master/0189-rotate-array) |
 | [0852-peak-index-in-a-mountain-array](https://github.com/Sandeepk62017/Leet-Code-Submission/tree/master/0852-peak-index-in-a-mountain-array) |
 ## Math
@@ -22,9 +23,14 @@ My Leet Code DSA Solutions in Java
 |  |
 | ------- |
 | [0034-find-first-and-last-position-of-element-in-sorted-array](https://github.com/Sandeepk62017/Leet-Code-Submission/tree/master/0034-find-first-and-last-position-of-element-in-sorted-array) |
+| [0074-search-a-2d-matrix](https://github.com/Sandeepk62017/Leet-Code-Submission/tree/master/0074-search-a-2d-matrix) |
 | [0852-peak-index-in-a-mountain-array](https://github.com/Sandeepk62017/Leet-Code-Submission/tree/master/0852-peak-index-in-a-mountain-array) |
 ## Ternary Search
 |  |
 | ------- |
 | [0852-peak-index-in-a-mountain-array](https://github.com/Sandeepk62017/Leet-Code-Submission/tree/master/0852-peak-index-in-a-mountain-array) |
+## Matrix
+|  |
+| ------- |
+| [0074-search-a-2d-matrix](https://github.com/Sandeepk62017/Leet-Code-Submission/tree/master/0074-search-a-2d-matrix) |
 <!---LeetCode Topics End-->
