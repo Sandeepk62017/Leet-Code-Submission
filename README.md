@@ -11,6 +11,7 @@ My Leet Code DSA Solutions in Java
 ## Math
 |  |
 | ------- |
+| [0009-palindrome-number](https://github.com/Sandeepk62017/Leet-Code-Submission/tree/master/0009-palindrome-number) |
 | [0189-rotate-array](https://github.com/Sandeepk62017/Leet-Code-Submission/tree/master/0189-rotate-array) |
 ## Two Pointers
 |  |
