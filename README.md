@@ -7,6 +7,7 @@ My Leet Code DSA Solutions in Java
 |  |
 | ------- |
 | [0189-rotate-array](https://github.com/Sandeepk62017/Leet-Code-Submission/tree/master/0189-rotate-array) |
+| [0852-peak-index-in-a-mountain-array](https://github.com/Sandeepk62017/Leet-Code-Submission/tree/master/0852-peak-index-in-a-mountain-array) |
 ## Math
 |  |
 | ------- |
@@ -15,4 +16,12 @@ My Leet Code DSA Solutions in Java
 |  |
 | ------- |
 | [0189-rotate-array](https://github.com/Sandeepk62017/Leet-Code-Submission/tree/master/0189-rotate-array) |
+## Binary Search
+|  |
+| ------- |
+| [0852-peak-index-in-a-mountain-array](https://github.com/Sandeepk62017/Leet-Code-Submission/tree/master/0852-peak-index-in-a-mountain-array) |
+## Ternary Search
+|  |
+| ------- |
+| [0852-peak-index-in-a-mountain-array](https://github.com/Sandeepk62017/Leet-Code-Submission/tree/master/0852-peak-index-in-a-mountain-array) |
 <!---LeetCode Topics End-->
